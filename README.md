@@ -1,5 +1,4 @@
-\# "Advanced Topics in Spatial Data" as part of the Summer School for Women in Political Methodology (July 24, 2026)
-
+# "Advanced Topics in Spatial Data" as part of the Summer School for Women in Political Methodology (July 24, 2026)
 
 
 <p align=center>   
@@ -7,15 +6,6 @@
 <a href="https://github.com/annestroppe/wpm-2026/archive/refs/heads/main.zip"><b>CLICK HERE FOR DOWNLOAD ALL COURSE MATERIALS</b></a> 
 
 </p>
-
-
-
-<p align=center>   
-
-<a href="https://annestroppe.github.io/wpm-2026/"><b>CLICK HERE FOR AN UNCLUTTERED VIEW</b></a> 
-
-</p>
-
 
 
 Materials for the Course "Advanced Topics in Spatial Data" as part of the Summer School for Women in Political Methodology (July 24, 2026)
@@ -30,7 +20,7 @@ Thanks a lot to Stefan Jünger (stefan.juenger@gesis.org) \& Dennis Abel (dennis
 
 
 
-\## Course Description
+## Course Description
 
 Many of the phenomena political scientists study don't sit independently in space: Voting outcomes, policy adoption, protest behaviour, and migration decisions all
 
@@ -46,31 +36,12 @@ This page comprises the official course repository with the most recent changes 
 
 
 
-\-   German Census 2022 data are provided by the \[Federal Statistical Office Germany, Wiesbaden 2025](https://ergebnisse.zensus2022.de/)
+- German Census 2022 data are provided by the \[Federal Statistical Office Germany, Wiesbaden 2025](https://ergebnisse.zensus2022.de/)
 
-
-
-\- Shapefiles, voting data, and car-related data for Cologne are gathered from the \[Open Data Portal Cologne](https://www.offenedaten-koeln.de/)
+- Shapefiles, voting data, and car-related data for Cologne are gathered from the \[Open Data Portal Cologne](https://www.offenedaten-koeln.de/)
 
 
 
 \*\*Please make sure that if you reuse any of the provided data to cite the original data sources.\*\*
 
-
-
-\## Slides
-
-\[Slidedeck](https://annestroppe.github.io/wpm-2026/slides/1\_Introduction.html)
-
-
-
-\## Exercises
-
-
-
-\[Neighborhood Matrices](https://annestroppe.github.io/wpm-2026/exercises/6\_Neighborhood\_Matrices.html)
-
-
-
-\[Spatial Regression](https://annestroppe.github.io/wpm-2026/exercises/7\_Spatial\_Regression.html)
 
